@@ -1,0 +1,12 @@
+# Only the database runs in Docker. The API and notebook run on your machine.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: hr_agent
+      POSTGRES_USER: hr_app
+      POSTGRES_PASSWORD: hr_app
+    ports: ["5435:5432"]
+    volumes: ["hr_agent_data:/var/lib/postgresql/data"]
+volumes:
+  hr_agent_data:

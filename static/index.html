@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>HR Agent · Bagas Hadi Prakoso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fragment+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+  <main class="phone">
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"><b>&gt;</b><i>_</i></span>
+        <div>
+          <h1>HR Agent</h1>
+          <p class="sub"><span class="status-dot"></span>AI agent · kebijakan &amp; cuti</p>
+        </div>
+      </div>
+      <button class="icon-btn" id="reset" type="button" aria-label="Percakapan baru" title="Percakapan baru">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </header>
+
+    <div class="account">
+      <label for="user">LOGIN SEBAGAI</label>
+      <div class="select-wrap">
+        <select id="user">
+          <option value="token-alya">Alya Pratama · EMP-001</option>
+          <option value="token-bima">Bima Santoso · EMP-002</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <div id="welcome" class="welcome">
+        <p class="eyebrow">// HR AGENT · NUSANTARA DIGITAL</p>
+        <h2 id="greeting">Halo!</h2>
+        <p class="lead">Tanya kebijakan HR, cek saldo cuti, atau siapkan pengajuan cuti. Jawaban diambil dari dokumen kebijakan.</p>
+        <div class="suggestions">
+          <button type="button" class="chip">Berapa sisa cuti saya?</button>
+          <button type="button" class="chip">Berapa jatah cuti tahunan?</button>
+          <button type="button" class="chip">Kapan surat dokter diperlukan?</button>
+          <button type="button" class="chip">Boleh WFH berapa hari per minggu?</button>
+        </div>
+      </div>
+    </section>
+
+    <form id="composer" class="composer">
+      <textarea id="message" rows="1" maxlength="1000" placeholder="Tanya apa saja soal HR…" aria-label="Pesan"></textarea>
+      <button id="send" class="send" type="submit" aria-label="Kirim">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+      </button>
+    </form>
+    <p class="footnote">RAG + 4 TOOLS · PGVECTOR · LANGCHAIN · FASTAPI</p>
+  </main>
+  <script type="module" src="/static/app.js?v=3"></script>
+</body>
+</html>

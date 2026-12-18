@@ -1,0 +1,9 @@
+# Same LangChain versions as the W3D2 API lab.
+langchain==1.4.9
+langchain-openai==1.7.4
+openai>=1.68
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-dotenv>=1.0
+psycopg[binary]>=3.2
+ipykernel>=6.29
